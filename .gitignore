@@ -1,0 +1,14 @@
+# Eseguibili compilati
+a.out
+*.out
+
+# File di bozza e input/output locali
+prova.cpp
+*.txt
+git_notes.md
+
+# Cartelle di debug generate da g++ su macOS
+*.dSYM/
+
+# File di sistema macOS
+.DS_Store
