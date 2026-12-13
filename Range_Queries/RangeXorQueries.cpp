@@ -3,6 +3,8 @@ using namespace std;
 using ll = long long;
 
 // Soluzione prefix xor sum
+// Time: O(n + q)
+// Space: O(n)
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
@@ -58,6 +60,8 @@ int main() {
 //     }
 // };
 
+// Time: O((n + q) log n)
+// Space: O(n)
 // int main() {
 //     ios::sync_with_stdio(false);
 //     cin.tie(nullptr);
