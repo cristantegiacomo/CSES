@@ -54,7 +54,7 @@ struct SegmentTree {
 };
 
 
-// Time: O((n + q) log (n + q))
+// Time: O((n + q) log(n + q))
 // Space: O(q + n)  -->  più precisamente O(n + q + K)  K <= min(n + 2q, V) con V = 10^9
 int main() {
     ios::sync_with_stdio(false);
