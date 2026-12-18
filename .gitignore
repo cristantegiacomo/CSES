@@ -1,6 +1,7 @@
 # Eseguibili compilati
 a.out
 *.out
+*.dSYM
 
 # File di bozza e input/output locali
 prova.cpp
